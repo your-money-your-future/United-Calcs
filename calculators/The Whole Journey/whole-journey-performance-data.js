@@ -5,214 +5,214 @@ window.WHOLE_JOURNEY_PERFORMANCE_DATA = {
   "reportSha256": "7762a467994644dd0b879e7a5bb72a4446ba6ed2827c4834882887d407d8ff19",
   "fund": "Cbus",
   "sourceId": "cbus-performance",
-  "ttrSourceSha256": "de178376adbdb69621ff3244474176c1138eafce74e769be221a5df73d1511fe",
+  "ttrSourceSha256": "d14b7100583dcee39972499b15449f5063bf62e4b08a4d06c3f4b47a5311361d",
   "ttrSourceUrl": "https://www.cbussuper.com.au/investments/investment-performance",
   "ttrSourceFormat": "html",
-  "methodology": "Published Cbus crediting rates; all available annualised periods; phases kept separate",
+  "methodology": "Published Cbus crediting rates from the official performance page; all available annualised periods; phases kept separate",
   "phases": {
     "accumulation": {
       "effectiveDates": [
-        "2026-10-31"
+        "2026-11-30"
       ],
       "options": [
         {
           "name": "Growth (MySuper)",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 10,
-              "rate": 0.0789
+              "rate": 0.0785
             },
             {
               "periodYears": 5,
-              "rate": 0.0614
+              "rate": 0.0626
             },
+            {
+              "periodYears": 3,
+              "rate": 0.0948
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0646
+            }
+          ]
+        },
+        {
+          "name": "High Growth",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 10,
+              "rate": 0.0944
+            },
+            {
+              "periodYears": 5,
+              "rate": 0.073
+            },
+            {
+              "periodYears": 3,
+              "rate": 0.1108
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0633
+            }
+          ]
+        },
+        {
+          "name": "Growth Plus",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
             {
               "periodYears": 3,
               "rate": 0.1026
             },
             {
               "periodYears": 1,
-              "rate": 0.0522
-            }
-          ]
-        },
-        {
-          "name": "High Growth",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 10,
-              "rate": 0.0951
-            },
-            {
-              "periodYears": 5,
-              "rate": 0.071
-            },
-            {
-              "periodYears": 3,
-              "rate": 0.1207
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0456
-            }
-          ]
-        },
-        {
-          "name": "Growth Plus",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 3,
-              "rate": 0.1111
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0493
+              "rate": 0.0648
             }
           ]
         },
         {
           "name": "Indexed Diversified",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.1206
+              "rate": 0.1072
             },
             {
               "periodYears": 1,
-              "rate": 0.0421
+              "rate": 0.0549
             }
           ]
         },
         {
           "name": "Conservative Growth",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 5,
-              "rate": 0.0478
+              "rate": 0.0484
             },
             {
               "periodYears": 3,
-              "rate": 0.0825
+              "rate": 0.0765
             },
             {
               "periodYears": 1,
-              "rate": 0.0439
+              "rate": 0.0539
             }
           ]
         },
         {
           "name": "Conservative",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 10,
-              "rate": 0.0435
+              "rate": 0.0438
             },
             {
               "periodYears": 5,
-              "rate": 0.0354
+              "rate": 0.0353
             },
             {
               "periodYears": 3,
-              "rate": 0.0616
+              "rate": 0.0576
             },
             {
               "periodYears": 1,
-              "rate": 0.0376
+              "rate": 0.0438
             }
           ]
         },
         {
           "name": "Overseas Shares",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.1514
+              "rate": 0.1481
             },
             {
               "periodYears": 1,
-              "rate": 0.0225
+              "rate": 0.0563
             }
           ]
         },
         {
           "name": "Australian Shares",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.1222
+              "rate": 0.1047
             },
             {
               "periodYears": 1,
-              "rate": 0.0371
+              "rate": 0.064
             }
           ]
         },
         {
           "name": "Property",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.0647
+              "rate": 0.0554
             },
             {
               "periodYears": 1,
-              "rate": 0.0821
+              "rate": 0.0789
             }
           ]
         },
         {
           "name": "Diversified Fixed Interest",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.0502
+              "rate": 0.0454
             },
             {
               "periodYears": 1,
-              "rate": 0.0222
+              "rate": 0.0271
             }
           ]
         },
         {
           "name": "Cash",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 10,
-              "rate": 0.0213
+              "rate": 0.0216
             },
             {
               "periodYears": 5,
-              "rate": 0.0325
+              "rate": 0.0332
             },
             {
               "periodYears": 3,
-              "rate": 0.0401
+              "rate": 0.0402
             },
             {
               "periodYears": 1,
-              "rate": 0.0389
+              "rate": 0.0399
             }
           ]
         }
@@ -220,310 +220,25 @@ window.WHOLE_JOURNEY_PERFORMANCE_DATA = {
     },
     "ttr": {
       "effectiveDates": [
-        "2026-10-31"
+        "2026-11-30"
       ],
       "options": [
         {
           "name": "Conservative Growth (default)",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 7,
-              "rate": 0.0532
+              "rate": 0.0522
             },
             {
               "periodYears": 5,
-              "rate": 0.0478
+              "rate": 0.0484
             },
             {
               "periodYears": 3,
-              "rate": 0.0825
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.044
-            }
-          ]
-        },
-        {
-          "name": "High Growth",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 7,
-              "rate": 0.0859
-            },
-            {
-              "periodYears": 5,
-              "rate": 0.0709
-            },
-            {
-              "periodYears": 3,
-              "rate": 0.121
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0457
-            }
-          ]
-        },
-        {
-          "name": "Growth Plus",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 3,
-              "rate": 0.1108
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0495
-            }
-          ]
-        },
-        {
-          "name": "Growth",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 7,
-              "rate": 0.0713
-            },
-            {
-              "periodYears": 5,
-              "rate": 0.0621
-            },
-            {
-              "periodYears": 3,
-              "rate": 0.103
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0523
-            }
-          ]
-        },
-        {
-          "name": "Indexed Diversified",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 3,
-              "rate": 0.1206
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0421
-            }
-          ]
-        },
-        {
-          "name": "Conservative",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 7,
-              "rate": 0.0367
-            },
-            {
-              "periodYears": 5,
-              "rate": 0.0354
-            },
-            {
-              "periodYears": 3,
-              "rate": 0.0616
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0376
-            }
-          ]
-        },
-        {
-          "name": "Overseas Shares",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 3,
-              "rate": 0.1518
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0221
-            }
-          ]
-        },
-        {
-          "name": "Australian Shares",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 3,
-              "rate": 0.1231
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0366
-            }
-          ]
-        },
-        {
-          "name": "Property",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 3,
-              "rate": 0.0641
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0821
-            }
-          ]
-        },
-        {
-          "name": "Diversified Fixed Interest",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 3,
-              "rate": 0.0501
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.022
-            }
-          ]
-        },
-        {
-          "name": "Cash",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 7,
-              "rate": 0.024
-            },
-            {
-              "periodYears": 5,
-              "rate": 0.0325
-            },
-            {
-              "periodYears": 3,
-              "rate": 0.0401
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.039
-            }
-          ]
-        }
-      ]
-    },
-    "retired": {
-      "effectiveDates": [
-        "2026-10-31"
-      ],
-      "options": [
-        {
-          "name": "Conservative Growth (default)",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 10,
-              "rate": 0.0686
-            },
-            {
-              "periodYears": 7,
-              "rate": 0.0593
-            },
-            {
-              "periodYears": 5,
-              "rate": 0.0527
-            },
-            {
-              "periodYears": 3,
-              "rate": 0.0897
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0465
-            }
-          ]
-        },
-        {
-          "name": "High Growth",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 10,
-              "rate": 0.1051
-            },
-            {
-              "periodYears": 7,
-              "rate": 0.0943
-            },
-            {
-              "periodYears": 5,
-              "rate": 0.0779
-            },
-            {
-              "periodYears": 3,
-              "rate": 0.1316
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.0511
-            }
-          ]
-        },
-        {
-          "name": "Growth Plus",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 3,
-              "rate": 0.1195
-            },
-            {
-              "periodYears": 1,
-              "rate": 0.052
-            }
-          ]
-        },
-        {
-          "name": "Growth",
-          "effectiveDate": "2026-10-31",
-          "basis": "Published",
-          "returns": [
-            {
-              "periodYears": 10,
-              "rate": 0.087
-            },
-            {
-              "periodYears": 7,
-              "rate": 0.0774
-            },
-            {
-              "periodYears": 5,
-              "rate": 0.0668
-            },
-            {
-              "periodYears": 3,
-              "rate": 0.1109
+              "rate": 0.0765
             },
             {
               "periodYears": 1,
@@ -532,135 +247,423 @@ window.WHOLE_JOURNEY_PERFORMANCE_DATA = {
           ]
         },
         {
-          "name": "Indexed Diversified",
-          "effectiveDate": "2026-10-31",
+          "name": "High Growth",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 7,
+              "rate": 0.0834
+            },
+            {
+              "periodYears": 5,
+              "rate": 0.0729
+            },
+            {
+              "periodYears": 3,
+              "rate": 0.111
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0634
+            }
+          ]
+        },
+        {
+          "name": "Growth Plus",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.1364
+              "rate": 0.1024
             },
             {
               "periodYears": 1,
-              "rate": 0.0492
+              "rate": 0.065
+            }
+          ]
+        },
+        {
+          "name": "Growth",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 7,
+              "rate": 0.0697
+            },
+            {
+              "periodYears": 5,
+              "rate": 0.0633
+            },
+            {
+              "periodYears": 3,
+              "rate": 0.0953
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0654
+            }
+          ]
+        },
+        {
+          "name": "Indexed Diversified",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 3,
+              "rate": 0.1072
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0548
             }
           ]
         },
         {
           "name": "Conservative",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
-              "periodYears": 10,
-              "rate": 0.048
-            },
-            {
               "periodYears": 7,
-              "rate": 0.0398
+              "rate": 0.0364
             },
             {
               "periodYears": 5,
-              "rate": 0.0381
+              "rate": 0.0354
             },
             {
               "periodYears": 3,
-              "rate": 0.0677
+              "rate": 0.0576
             },
             {
               "periodYears": 1,
-              "rate": 0.0393
+              "rate": 0.0437
             }
           ]
         },
         {
           "name": "Overseas Shares",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.1652
+              "rate": 0.1485
             },
             {
               "periodYears": 1,
-              "rate": 0.0256
+              "rate": 0.0561
             }
           ]
         },
         {
           "name": "Australian Shares",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.1354
+              "rate": 0.105
             },
             {
               "periodYears": 1,
-              "rate": 0.043
+              "rate": 0.0634
             }
           ]
         },
         {
           "name": "Property",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.071
+              "rate": 0.0548
             },
             {
               "periodYears": 1,
-              "rate": 0.092
+              "rate": 0.0792
             }
           ]
         },
         {
           "name": "Diversified Fixed Interest",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 3,
-              "rate": 0.0592
+              "rate": 0.0453
             },
             {
               "periodYears": 1,
-              "rate": 0.0258
+              "rate": 0.0269
             }
           ]
         },
         {
           "name": "Cash",
-          "effectiveDate": "2026-10-31",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 7,
+              "rate": 0.0244
+            },
+            {
+              "periodYears": 5,
+              "rate": 0.0332
+            },
+            {
+              "periodYears": 3,
+              "rate": 0.0402
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0399
+            }
+          ]
+        }
+      ]
+    },
+    "retired": {
+      "effectiveDates": [
+        "2026-11-30"
+      ],
+      "options": [
+        {
+          "name": "Conservative Growth (default)",
+          "effectiveDate": "2026-11-30",
           "basis": "Published",
           "returns": [
             {
               "periodYears": 10,
-              "rate": 0.0251
+              "rate": 0.0686
             },
             {
               "periodYears": 7,
-              "rate": 0.0278
+              "rate": 0.0584
             },
             {
               "periodYears": 5,
-              "rate": 0.0376
+              "rate": 0.0537
             },
             {
               "periodYears": 3,
-              "rate": 0.0464
+              "rate": 0.0833
             },
             {
               "periodYears": 1,
-              "rate": 0.0457
+              "rate": 0.0588
+            }
+          ]
+        },
+        {
+          "name": "High Growth",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 10,
+              "rate": 0.1044
+            },
+            {
+              "periodYears": 7,
+              "rate": 0.0917
+            },
+            {
+              "periodYears": 5,
+              "rate": 0.0805
+            },
+            {
+              "periodYears": 3,
+              "rate": 0.1214
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0725
+            }
+          ]
+        },
+        {
+          "name": "Growth Plus",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 3,
+              "rate": 0.1108
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0709
+            }
+          ]
+        },
+        {
+          "name": "Growth",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 10,
+              "rate": 0.0868
+            },
+            {
+              "periodYears": 7,
+              "rate": 0.0758
+            },
+            {
+              "periodYears": 5,
+              "rate": 0.0685
+            },
+            {
+              "periodYears": 3,
+              "rate": 0.1029
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0701
+            }
+          ]
+        },
+        {
+          "name": "Indexed Diversified",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 3,
+              "rate": 0.1214
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0635
+            }
+          ]
+        },
+        {
+          "name": "Conservative",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 10,
+              "rate": 0.0484
+            },
+            {
+              "periodYears": 7,
+              "rate": 0.0395
+            },
+            {
+              "periodYears": 5,
+              "rate": 0.0382
+            },
+            {
+              "periodYears": 3,
+              "rate": 0.0634
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.047
+            }
+          ]
+        },
+        {
+          "name": "Overseas Shares",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 3,
+              "rate": 0.1619
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.063
+            }
+          ]
+        },
+        {
+          "name": "Australian Shares",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 3,
+              "rate": 0.1162
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.072
+            }
+          ]
+        },
+        {
+          "name": "Property",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 3,
+              "rate": 0.0608
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0892
+            }
+          ]
+        },
+        {
+          "name": "Diversified Fixed Interest",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 3,
+              "rate": 0.0534
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0317
+            }
+          ]
+        },
+        {
+          "name": "Cash",
+          "effectiveDate": "2026-11-30",
+          "basis": "Published",
+          "returns": [
+            {
+              "periodYears": 10,
+              "rate": 0.0254
+            },
+            {
+              "periodYears": 7,
+              "rate": 0.0283
+            },
+            {
+              "periodYears": 5,
+              "rate": 0.0384
+            },
+            {
+              "periodYears": 3,
+              "rate": 0.0466
+            },
+            {
+              "periodYears": 1,
+              "rate": 0.0469
             }
           ]
         }
       ]
     }
-  }
+  },
+  "sourceRetrievedDate": "2026-12-22",
+  "sourceUrl": "https://www.cbussuper.com.au/investments/investment-performance",
+  "sourceSha256": "d14b7100583dcee39972499b15449f5063bf62e4b08a4d06c3f4b47a5311361d"
 };
